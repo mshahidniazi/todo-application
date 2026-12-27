@@ -118,3 +118,20 @@ footer {
   color: #64748b;
   font-size: 0.85rem;
 }
+
+/* Tablet */
+@media (max-width: 768px) {
+  .task-form { flex-wrap: wrap; }
+  .field:first-child { flex: 1 1 100%; }
+  .field { flex: 1; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .task-form { flex-direction: column; align-items: stretch; }
+  .field, .field:first-child { flex: none; }
+  .filters button { flex: 1; }
+  .task { flex-wrap: wrap; }
+  .task-actions { width: 100%; padding-left: 30px; }
+  .task-actions button { flex: 1; }
+}
